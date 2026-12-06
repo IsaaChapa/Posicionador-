@@ -43,10 +43,10 @@ Sistema de control y adquisición automatizada para mediciones de patrones de ra
 └──────────┬───────────────┘                                      ▼
            │ GPIB (VISA / SCPI)                         Motores a pasos
            ▼                                            (Lineal, Horizontal, Vertical)
-┌──────────────────────────┐
-│ Generador RF  +  Analizador│
-│ de espectro               │
-└──────────────────────────┘
+┌─────────────────────────────┐
+│ Generador RF  +  Analizador │
+│ de espectro                 │
+└─────────────────────────────┘
 ```
 
 **Flujo de un barrido en modo medición:**
@@ -64,7 +64,7 @@ La PC reproduce internamente la lógica de movimiento del firmware (`RecorridoAT
 
 | Archivo | Descripción |
 |---|---|
-| `control_gtem.ino` | Firmware del microcontrolador (ATmega328P / Arduino). Generación de pulsos, EEPROM, protocolo serial y paro de emergencia. |
+| `Posicionador_MC.ino` | Firmware del microcontrolador (ATmega328P / Arduino). Generación de pulsos, EEPROM, protocolo serial y paro de emergencia. |
 | `Form1.cs` | Aplicación Windows Forms: interfaz, control GPIB, lógica de barrido y exportación CSV. |
 
 > **Nota:** el formulario de selección de instrumentos `GPIBSelect` y el archivo de diseño (`Form1.Designer.cs`) forman parte del proyecto de Visual Studio y deben incluirse en el repositorio para compilar.
