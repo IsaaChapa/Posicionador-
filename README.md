@@ -1,4 +1,4 @@
-# Control GTEM
+# Control Posicionador
 
 Sistema de control y adquisición automatizada para mediciones en una celda GTEM. Una aplicación de escritorio en **C# (Windows Forms)** coordina un **posicionador de 3 ejes** (basado en un microcontrolador ATmega/Arduino) con un **generador de señal RF** y un **analizador de espectro** conectados por GPIB. La aplicación recorre una malla de posiciones, mide la amplitud en cada una y exporta los resultados a un archivo CSV compatible con Excel.
 
